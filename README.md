@@ -4,13 +4,11 @@
 
 > **Rated 18+: strong blood and gore.**
 
-Current version: **0.8.0 "Online"**: Windows 10/11, 64-bit
 
 ---
 
 ## Download
 
-Grab **`IRONLINE-0.8.0-Windows.zip`** from the [latest release](../../releases/latest).
 
 Everyone you play with needs the **same version**: online play only matches players on the same build.
 
